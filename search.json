@@ -39,21 +39,21 @@
     "href": "cv.html#education",
     "title": "CV",
     "section": "Education",
-    "text": "Education\n\nBoston University\nM.S. in Financial Management, concentration in Artificial Intelligence\nExpected January 2027 · Boston, MA\nCoursework includes Financial Analytics, Quantitative Methods for Finance, Applied Generative AI for Business Analytics, Big Data & Cloud Analytics for Business, and Corporate Finance.\n\n\nMcMaster University\nHonours B.Sc. in Mathematics & Statistics, minor in Economics\nSeptember 2019–June 2024 · Hamilton, Ontario, Canada\nCoursework includes applied statistics, regression analysis, and probability."
+    "text": "Education\n\nBoston University\nM.S. in Financial Management, concentration in Artificial Intelligence\nSeptember 2025–January 2027 (expected) · Boston, MA\nCoursework includes Financial Analytics, Quantitative Methods for Finance, Applied Generative AI for Business Analytics, Big Data & Cloud Analytics for Business, and Corporate Finance.\n\n\nMcMaster University\nHonours B.Sc. in Mathematics & Statistics, minor in Economics\nSeptember 2020–June 2024 · Hamilton, Ontario, Canada\nCoursework includes applied statistics, regression analysis, and probability."
   },
   {
     "objectID": "cv.html#selected-projects",
     "href": "cv.html#selected-projects",
     "title": "CV",
     "section": "Selected projects",
-    "text": "Selected projects\n\nEmployer branding and employee review analysis — Winning team member, ABA@BU Hackathon, October 2026. Booz Allen Hamilton as the focal employer; Accenture and Capgemini as peer benchmarks.\nSEC 10-K extraction and retrieval — Work on 7,754 filings across seven SIC industry groups, including Risk Factors and MD&A extraction.\nL’Oréal and Estée Lauder financial analysis — Comparison of profitability, liquidity, operating efficiency, and solvency, including six financial ratios.\nOntario population growth modeling — Five-member course project in 2023; R analysis reconstructed in November 2026 using 52 annual observations and a ten-year holdout."
+    "text": "Selected projects\n\nMuseum Heist with an Intelligent Guard · Implemented core Python/Pygame game environment components and integrated them with teammate-developed guard strategies. The team compared capture rates across 900 simulations.\nEvaluating Personal Job Market Prospects in 2026 · Cross-checked the team website’s sample counts, charts, and denominators for a study of 91 U.S. software-publishing postings, then presented the scorecard and its limitations.\nEmployer branding and employee review analysis — Winning team member, ABA@BU Hackathon, October 2026. Booz Allen Hamilton as the focal employer; Accenture and Capgemini as peer benchmarks.\nSEC 10-K extraction and retrieval — Work on 7,754 filings across seven SIC industry groups, including Risk Factors and MD&A extraction.\nL’Oréal and Estée Lauder financial analysis — Comparison of profitability, liquidity, operating efficiency, and solvency, including six financial ratios.\nOntario population growth modeling — Five-member course project in 2023; R analysis reconstructed in November 2026 using 52 annual observations and a ten-year holdout."
   },
   {
     "objectID": "cv.html#professional-experience",
     "href": "cv.html#professional-experience",
     "title": "CV",
     "section": "Professional experience",
-    "text": "Professional experience\n\nC.H.I. Trading Co., Ltd\nIntern · August–October 2023 · Canada\n\nReviewed and archived records from approximately 2020–2023, checked dates and content, and helped correct errors.\nAssisted with client communications and contract revisions, and coordinated with clients and management on contract-signing arrangements.\n\n\n\nChina Construction Bank, Toronto Branch\nCompliance Intern · July–August 2023\n\nEntered data and verified information for the Wolfsberg AML Questionnaire.\nReviewed 2022–2023 compliance documents for completeness and accuracy while handling confidential banking information for regulatory reporting.\n\n\n\nBank of Beijing\nIntern · January–May 2021 · Beijing, China\n\nReviewed customer documentation for retail and corporate banking services.\nDeveloped familiarity with retail and corporate banking products and routine service procedures."
+    "text": "Professional experience\n\nC.H.I. Trading Co., Ltd\nIntern · August–October 2023 · Canada\n\nChecked and organized 2020–2023 business records, verified dates and content, and helped correct inconsistencies.\nSupported client communications, contract revisions, and signing coordination.\n\n\n\nChina Construction Bank, Toronto Branch\nCompliance Intern · July–August 2023\n\nEntered and verified Wolfsberg AML Questionnaire information and reviewed compliance documents for completeness and accuracy.\nHandled confidential banking information for regulatory reporting.\n\n\n\nBank of Beijing\nIntern · January–May 2021 · Beijing, China\n\nReviewed customer documentation for retail and corporate banking services."
   },
   {
     "objectID": "cv.html#recognition",
@@ -67,7 +67,7 @@
     "href": "cv.html#certifications",
     "title": "CV",
     "section": "Certifications",
-    "text": "Certifications\n\nBloomberg · October 2026\nAWS Academy Cloud Foundations · October 2026\nAWS Academy Graduate — Generative AI Foundations · April 2026"
+    "text": "Certifications\n\nBloomberg Market Concepts (BMC) and Bloomberg Spreadsheet Analysis (BSA) · December 2026\nAWS Academy Cloud Foundations · October 2026\nAWS Academy Graduate — Generative AI Foundations · April 2026"
   },
   {
     "objectID": "cv.html#skills",
@@ -112,6 +112,20 @@
     "text": "Beyond coursework\nAs a volunteer online English teacher, I adapted lessons for children ages 6–13. I also welcomed incoming international students at Toronto Pearson Airport through McMaster University. These experiences strengthened my interest in making information accessible to people with different backgrounds.\nExplore the projects behind these interests, or get in touch."
   },
   {
+    "objectID": "projects.html#museum-heist-with-an-intelligent-guard",
+    "href": "projects.html#museum-heist-with-an-intelligent-guard",
+    "title": "Projects",
+    "section": "Museum Heist with an Intelligent Guard",
+    "text": "Museum Heist with an Intelligent Guard\n\nCS664 term project · Team project · December 2026\n\nI implemented core game environment components, including procedural maze generation, movement rules, real-time scheduling, player and guard sensing cues, controls, and Pygame rendering and audio. I integrated the environment with teammate-developed guard strategies and supported environment and integration testing. The team compared capture rates across 900 simulations.\nView the Museum Heist repository\n\nPython Pygame Simulation"
+  },
+  {
+    "objectID": "projects.html#evaluating-personal-job-market-prospects-in-2026",
+    "href": "projects.html#evaluating-personal-job-market-prospects-in-2026",
+    "title": "Projects",
+    "section": "Evaluating Personal Job Market Prospects in 2026",
+    "text": "Evaluating Personal Job Market Prospects in 2026\n\nBig Data & Cloud Analytics for Business · Team project · December 2026\n\nI cross-checked sample counts, charts, and scorecard denominators on the team career-analytics website against notebooks and the report for a study of 91 U.S. software-publishing job postings. I presented the multicriteria scorecard, explained limitations from missing data and employer concentration, and communicated job-search and learning recommendations.\n\nData validation Scorecards Data visualization"
+  },
+  {
     "objectID": "projects.html#employer-branding-and-employee-review-analysis",
     "href": "projects.html#employer-branding-and-employee-review-analysis",
     "title": "Projects",
@@ -151,7 +165,7 @@
     "href": "contact.html#email",
     "title": "Contact",
     "section": "Email",
-    "text": "Email\nannabellaxuaijia@gmail.com"
+    "text": "Email\naijiax@bu.edu"
   },
   {
     "objectID": "contact.html#professional-profiles",
