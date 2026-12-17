@@ -9,6 +9,40 @@ page-layout: full
 Academic and team projects connecting finance, business questions, and data. Each summary describes the project context and my work; the diagrams show workflows and analytical frameworks.
 :::
 
+::: {.project #museum-heist style="grid-template-columns: minmax(0, 1fr)"}
+::: {.project-content}
+## Museum Heist with an Intelligent Guard
+
+::: {.project-meta}
+CS664 term project · Team project · December 2026
+:::
+
+I implemented core game environment components, including procedural maze generation, movement rules, real-time scheduling, player and guard sensing cues, controls, and Pygame rendering and audio. I integrated the environment with teammate-developed guard strategies and supported environment and integration testing. The team compared capture rates across 900 simulations.
+
+[View the Museum Heist repository](https://github.com/Annabella-Xu/CS664_TermProject)
+
+::: {.tag-list}
+[Python]{.tag} [Pygame]{.tag} [Simulation]{.tag}
+:::
+:::
+:::
+
+::: {.project #job-market-prospects style="grid-template-columns: minmax(0, 1fr)"}
+::: {.project-content}
+## Evaluating Personal Job Market Prospects in 2026
+
+::: {.project-meta}
+Big Data & Cloud Analytics for Business · Team project · December 2026
+:::
+
+I cross-checked sample counts, charts, and scorecard denominators on the team career-analytics website against notebooks and the report for a study of 91 U.S. software-publishing job postings. I presented the multicriteria scorecard, explained limitations from missing data and employer concentration, and communicated job-search and learning recommendations.
+
+::: {.tag-list}
+[Data validation]{.tag} [Scorecards]{.tag} [Data visualization]{.tag}
+:::
+:::
+:::
+
 ::: {.project #employer-branding}
 ::: {.project-visual}
 ![Comparing 505 job postings with 1,245 employee reviews to examine employer messaging and employee experience.](assets/employer.svg){width=400 height=240 loading=lazy fig-alt="Comparing 505 job postings with 1,245 employee reviews to examine employer messaging and employee experience."}

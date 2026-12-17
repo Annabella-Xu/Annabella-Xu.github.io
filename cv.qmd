@@ -19,7 +19,7 @@ A mathematics and statistics foundation, graduate study in financial management 
 
 **M.S. in Financial Management, concentration in Artificial Intelligence**
 
-[Expected January 2027 · Boston, MA]{.date}
+[September 2025–January 2027 (expected) · Boston, MA]{.date}
 
 Coursework includes Financial Analytics, Quantitative Methods for Finance, Applied Generative AI for Business Analytics, Big Data & Cloud Analytics for Business, and Corporate Finance.
 :::
@@ -29,13 +29,15 @@ Coursework includes Financial Analytics, Quantitative Methods for Finance, Appli
 
 **Honours B.Sc. in Mathematics & Statistics, minor in Economics**
 
-[September 2019–June 2024 · Hamilton, Ontario, Canada]{.date}
+[September 2020–June 2024 · Hamilton, Ontario, Canada]{.date}
 
 Coursework includes applied statistics, regression analysis, and probability.
 :::
 
 ## Selected projects
 
+- **[Museum Heist with an Intelligent Guard](projects.qmd#museum-heist)** · Implemented core Python/Pygame game environment components and integrated them with teammate-developed guard strategies. The team compared capture rates across 900 simulations.
+- **[Evaluating Personal Job Market Prospects in 2026](projects.qmd#job-market-prospects)** · Cross-checked the team website's sample counts, charts, and denominators for a study of 91 U.S. software-publishing postings, then presented the scorecard and its limitations.
 - **[Employer branding and employee review analysis](hackathon.qmd)** — Winning team member, ABA@BU Hackathon, October 2026. Booz Allen Hamilton as the focal employer; Accenture and Capgemini as peer benchmarks.
 - **[SEC 10-K extraction and retrieval](projects.qmd#sec-retrieval)** — Work on 7,754 filings across seven SIC industry groups, including Risk Factors and MD&A extraction.
 - **[L’Oréal and Estée Lauder financial analysis](projects.qmd#financial-analysis)** — Comparison of profitability, liquidity, operating efficiency, and solvency, including six financial ratios.
@@ -48,8 +50,8 @@ Coursework includes applied statistics, regression analysis, and probability.
 
 **Intern** · [August–October 2023 · Canada]{.date}
 
-- Reviewed and archived records from approximately 2020–2023, checked dates and content, and helped correct errors.
-- Assisted with client communications and contract revisions, and coordinated with clients and management on contract-signing arrangements.
+- Checked and organized 2020–2023 business records, verified dates and content, and helped correct inconsistencies.
+- Supported client communications, contract revisions, and signing coordination.
 :::
 
 ::: {.timeline}
@@ -57,8 +59,8 @@ Coursework includes applied statistics, regression analysis, and probability.
 
 **Compliance Intern** · [July–August 2023]{.date}
 
-- Entered data and verified information for the Wolfsberg AML Questionnaire.
-- Reviewed 2022–2023 compliance documents for completeness and accuracy while handling confidential banking information for regulatory reporting.
+- Entered and verified Wolfsberg AML Questionnaire information and reviewed compliance documents for completeness and accuracy.
+- Handled confidential banking information for regulatory reporting.
 :::
 
 ::: {.timeline}
@@ -67,7 +69,6 @@ Coursework includes applied statistics, regression analysis, and probability.
 **Intern** · [January–May 2021 · Beijing, China]{.date}
 
 - Reviewed customer documentation for retail and corporate banking services.
-- Developed familiarity with retail and corporate banking products and routine service procedures.
 :::
 
 ## Recognition
@@ -81,7 +82,7 @@ Competition: *Models and Applications for a Business Case: Employer Promise and 
 
 ## Certifications
 
-- **Bloomberg** · October 2026
+- **Bloomberg Market Concepts (BMC) and Bloomberg Spreadsheet Analysis (BSA)** · December 2026
 - **AWS Academy Cloud Foundations** · October 2026
 - **AWS Academy Graduate — Generative AI Foundations** · April 2026
 

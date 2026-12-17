@@ -23,12 +23,12 @@ Repository: https://github.com/Annabella-Xu/Annabella-Xu.github.io
 ## Content updates
 
 - `index.qmd`: About You and professional interests.
-- `projects.qmd`: Four academic/team project summaries.
+- `projects.qmd`: Academic and team project summaries, including the CS664 stealth game and the software-publishing job market study.
 - `hackathon.qmd`: Winning-team case study with focal employer, peer benchmarks, methods, and recognition.
 - `population.qmd`: Clearly dated 2026 reconstruction with holdout results.
 - `cv.qmd`: Education, experience, certifications, and CV links.
 - `contact.qmd`: Email and professional profiles.
-- `assets/Annabella-Xu-Resume.pdf`: Exact copy of the latest resume exported natively from Pages to `Desktop/work/Annabella Xu Resume - job.pdf` on 19 November 2026.
+- `assets/Annabella-Xu-Resume.pdf`: Approved English master résumé dated 16 December 2026.
 - `styles.css`: Responsive visual design.
 - `about.qmd`: Compatibility page for the previous About URL.
 
